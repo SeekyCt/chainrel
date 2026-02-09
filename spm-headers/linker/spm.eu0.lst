@@ -1098,6 +1098,7 @@
 
 // wpadmgr.c
 8023697c:wpadGetWork
+80236af8:wpadMain
 80237688:wpadGetButtonsHeld
 802376b0:wpadGetButtonsPressed
 802376c4:wpadGetButtonsHeldRepeat

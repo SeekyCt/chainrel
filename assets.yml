@@ -1,0 +1,5 @@
+# == Format ==
+# assetPathHere:
+#     symbol: symbolHere (<symbol>_end will also be created)
+#     align: alignmentHere (default 4)
+#     section: sectionHere (default .rodata)
